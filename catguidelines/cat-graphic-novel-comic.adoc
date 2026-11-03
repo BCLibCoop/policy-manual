@@ -52,9 +52,13 @@ below section describes fields that are useful to the description of graphic nov
 The Bibliographic Record for information about other required MARC fields.
 ======
 
+General 
 
-Comics Series
-^^^^^^^^^^^^^
+Additional Information for Comics Series
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Additional Information for Graphic Novel Series Adapted From Other Works
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Other Considerations
 ++++++++++++++++++++
