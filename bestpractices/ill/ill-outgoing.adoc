@@ -18,7 +18,7 @@ Setting up ILL Patron Accounts
 
 The steps to create an ILL patron account are the same 
 as a https://docs.libraries.coop/sitka/_registering_new_patrons.html#_registering_a_patron[regular patron account].
-  For _Main (Profile) Permission Group_ select the ILL option for your library type.
+For _Main (Profile) Permission Group_ select the ILL option for your library type.
 
 Recommendation for setting up ILL patron accounts:
 
