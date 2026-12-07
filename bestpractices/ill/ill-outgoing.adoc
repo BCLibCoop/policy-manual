@@ -7,22 +7,25 @@ create for other libraries.  These accounts allow you to check out items going t
 they show as checked out in Evergreen and you can easily follow up with a library about all of the 
 items that have been sent to them via interlibrary loan.  
 
-NOTE: If you are an Interlibrary Connect library do not set up accounts for the other libraries in your
-Connect zone. 
+[NOTE]
+======
+If you are an Interlibrary Connect library do not set up accounts for the other libraries in your
+Connect zone.
+====== 
 
 Setting up ILL Patron Accounts
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 The steps to create an ILL patron account are the same 
-as a http://docs.libraries.coop/sitka/_register_new_patrons.html[regular patron account].  For *Main (Profile)
-Permission Group* select the ILL option for your library type.
+as a https://docs.libraries.coop/sitka/_registering_new_patrons.html#_registering_a_patron[regular patron account].
+  For _Main (Profile) Permission Group_ select the ILL option for your library type.
 
 Recommendation for setting up ILL patron accounts:
 
-* include the library's ILL or general email so that Evergreen sends the library pre-due and overdue email
+* include the library's ILL or general email so that Evergreen sends the library pre-due, overdue, and final invoice email
 notifications. 
 * include the library's ILL or general address if your library does paper overdues with 
-http://docs.libraries.coop/sitka/_final_notices.html[final notices].  Billing 
+https://docs.libraries.coop/sitka/_overdue_notifications.html#_paper_overdue_notices[final invoice notices].  Billing 
 notices will be generated for lost materials.
 * use a naming convention so you can easily retrieve the accounts via the barcode or patron search.
 * request an ILL permission group specific 

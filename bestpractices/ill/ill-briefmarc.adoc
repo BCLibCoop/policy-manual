@@ -24,7 +24,7 @@ identify the record as a brief ILL record:
 ** 599 $aILL with a subfield $9 containing the Library Archives Canada code of the library who created the record.
 
 These records can be created using the sitka_book_rda MARC template. This template is available by
-selecting http://docs.libraries.coop/sitka/_creating_new_bibliographic_records.html[*Cataloguing → 
+selecting https://docs.libraries.coop/sitka/_creating_new_records_for_bibliographic_resources.html[*Cataloguing → 
 Create New Marc Record*].
 
 * Volume records should use 'ILL' for the call number. This call number does not need to be changed on a
